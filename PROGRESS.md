@@ -10,3 +10,4 @@
 | 27/11 | Binary Search | Basic Algorithms | Easy | ✅ Solved | 10 min |
 | 27/11 | Move Zeroes | Basic Algorithms | Easy | ✅ Solved | 12 min |
 | 27/11 | Valid Parentheses | Stacks | Easy | ✅ Solved | 15 min |
+| 27/11 | Reverse Linked List | Linked Lists | Easy | ✅ Solved | 12 min |
